@@ -1,0 +1,80 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-24T17:38:16.054Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 4,
+    "implemented": 4,
+    "items": [
+      {
+        "id": "REQ-20",
+        "summary": "Add a new 'Sofa & Upholstery Deep Cleaning' service section to the website. The section should showcase four cleaning services: Sofa Deep Cleaning (₹90 per running foot), Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning. Display each service as a card with an appropriate icon, service title, short description, and pricing where applicable. Place this section after the existing Services section (before PriceList or ACJetGallery). Style it consistently with the existing Deep Ocean Blue / Electric Cyan theme.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/UpholsteryServices.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/UpholsteryServices.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-21",
+        "summary": "Add 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning' as selectable options in the Contact & Booking section's service type dropdown alongside the existing AC service options.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ContactBooking.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ContactBooking.tsx"
+        ]
+      },
+      {
+        "id": "REQ-22",
+        "summary": "Add Sofa Deep Cleaning pricing entry (₹90 per running foot) to the existing PriceList section, alongside the AC service prices. Also add entries for Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning with appropriate pricing labels (e.g., 'Price on Request' or a standard rate if known). Style the new entries consistently with the existing price cards.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/PriceList.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/PriceList.tsx"
+        ]
+      },
+      {
+        "id": "REQ-23",
+        "summary": "Enhance the SEO meta tags in frontend/index.html to add top-notch, high-traffic keywords including: 'best AC service near me', 'best AC repair near me', 'AC service near me Ahmedabad', 'AC repair near me Ahmedabad', 'AC service near me Gandhinagar', 'split AC service near me', 'sofa cleaning near me Ahmedabad', 'sofa deep cleaning Ahmedabad', 'sofa cleaning Gandhinagar', 'carpet cleaning Ahmedabad', 'mattress cleaning Ahmedabad', 'chair cleaning Ahmedabad', 'sofa cleaning per running foot Ahmedabad', 'best sofa cleaning service Ahmedabad', 'upholstery cleaning Ahmedabad', 'home cleaning service Ahmedabad'. Update the meta description to also mention sofa, carpet, chair, and mattress deep cleaning services alongside the AC services. Update the page title or add alternate title tags if beneficial for SEO.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/index.html"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.html",
+    "frontend/public/assets/generated/carpet-icon.dim_200x200.png",
+    "frontend/public/assets/generated/mattress-icon.dim_200x200.png",
+    "frontend/public/assets/generated/sofa-cleaning-hero.dim_800x500.jpg",
+    "frontend/public/assets/generated/sofa-icon.dim_200x200.png",
+    "frontend/src/App.tsx",
+    "frontend/src/components/ContactBooking.tsx",
+    "frontend/src/components/PriceList.tsx",
+    "frontend/src/components/UpholsteryServices.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

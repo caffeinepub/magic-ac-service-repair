@@ -1,0 +1,78 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add Sofa/Carpet/Chair/Mattress Cleaning Service & Enhanced SEO Keywords",
+  "requirements": [
+    {
+      "id": "REQ-20",
+      "summary": "Add a new 'Sofa & Upholstery Deep Cleaning' service section showcasing four cleaning services with cards, icons, descriptions, and pricing",
+      "acceptanceCriteria": [
+        "A new section titled 'Sofa & Upholstery Deep Cleaning' is visible on the page",
+        "Cards for Sofa Deep Cleaning, Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning are displayed",
+        "Sofa Deep Cleaning card shows pricing of ₹90 per running foot",
+        "Each card has an icon, service title, and short description",
+        "Section is placed after the AC Services section",
+        "Section styling matches the existing Deep Ocean Blue / Electric Cyan theme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/UpholsteryServices.tsx",
+          "operation": "create",
+          "description": "Create a new UpholsteryServices component that displays four service cards (Sofa Deep Cleaning at ₹90/running foot, Carpet Deep Cleaning, Chair Deep Cleaning, Mattress Deep Cleaning). Each card includes an icon, service title, short description, and pricing. Use the generated image assets: frontend/public/assets/generated/sofa-icon.dim_200x200.png, frontend/public/assets/generated/carpet-icon.dim_200x200.png, frontend/public/assets/generated/mattress-icon.dim_200x200.png for the service card icons. Style consistently with the existing Deep Ocean Blue (#0A2540), Ice White (#F0F8FF), Electric Cyan (#00D4FF) theme. Include a section heading 'Sofa & Upholstery Deep Cleaning' and a CTA button that smooth-scrolls to the contact section similar to the existing Services component."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import the new UpholsteryServices component and add it to the page composition after the Services section and before PriceList, ensuring the new section is visible in the correct order within the application flow."
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Add Sofa, Carpet, Chair, and Mattress Deep Cleaning options to the Contact & Booking section's service type dropdown",
+      "acceptanceCriteria": [
+        "The booking form service type dropdown includes 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning' as options",
+        "All existing AC service options remain intact in the dropdown"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ContactBooking.tsx",
+          "operation": "modify",
+          "description": "Add four new options to the serviceType select dropdown: 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning'. Preserve all seven existing AC service options (Split AC Installation, Service & Wash, Gas Refilling, Repair, Uninstallation, AMC, Emergency Repair). Maintain the existing validation logic and WhatsApp integration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "summary": "Add Sofa Deep Cleaning and other upholstery cleaning service pricing entries to the PriceList section",
+      "acceptanceCriteria": [
+        "PriceList section includes a card for 'Sofa Deep Cleaning – ₹90/running foot'",
+        "PriceList section includes cards for Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning",
+        "New price cards match the visual style of existing AC service price cards"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/PriceList.tsx",
+          "operation": "modify",
+          "description": "Add four new pricing cards to the existing grid: 'Sofa Deep Cleaning' at ₹90 per running foot, 'Carpet Deep Cleaning' with appropriate pricing (e.g., 'Price on Request'), 'Chair Deep Cleaning' with appropriate pricing, and 'Mattress Deep Cleaning' with appropriate pricing. Style the new cards identically to the existing six Split AC service price cards, maintaining the transparent pricing theme and visual consistency. Use the same card layout, hover effects, and color scheme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "summary": "Enhance SEO meta tags with top-notch high-traffic keywords for AC and upholstery cleaning services in Ahmedabad and Gandhinagar",
+      "acceptanceCriteria": [
+        "frontend/index.html meta keywords include 'best AC service near me', 'best AC repair near me', and all listed sofa/upholstery cleaning keywords",
+        "Meta description is updated to mention sofa, carpet, chair, and mattress deep cleaning in addition to AC services",
+        "All existing SEO keywords and structured data are preserved"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the meta keywords tag to include all requested keywords: 'best AC service near me', 'best AC repair near me', 'AC service near me Ahmedabad', 'AC repair near me Ahmedabad', 'AC service near me Gandhinagar', 'split AC service near me', 'sofa cleaning near me Ahmedabad', 'sofa deep cleaning Ahmedabad', 'sofa cleaning Gandhinagar', 'carpet cleaning Ahmedabad', 'mattress cleaning Ahmedabad', 'chair cleaning Ahmedabad', 'sofa cleaning per running foot Ahmedabad', 'best sofa cleaning service Ahmedabad', 'upholstery cleaning Ahmedabad', 'home cleaning service Ahmedabad'. Update the meta description to mention sofa, carpet, chair, and mattress deep cleaning services alongside the existing AC services. Update the Open Graph and Twitter Card descriptions similarly. Preserve all existing AC-related keywords, Schema.org structured data, and other meta tags."
+        }
+      ]
+    }
+  ]
+}

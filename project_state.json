@@ -1,0 +1,315 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "Professional website for Magic AC Service & Repair. Includes contact number 80002 62644, WhatsApp link, Book Now button, SEO keywords for Ahmedabad and Gandhinagar areas, and a modern design. Updated: Soda Deep Cleaning removed, AC Foam Water Jet Service added, highlighted same-day service for Nikol/Naroda/Bapunagar/Hiravadi/Odhav/Kubernagar/Krishnanagar/Vastral/Nana Chiloda/Hanspura/Kathvada areas, live/action images for AC jet service, before & after images, Instagram icon linking to magical_sofa_cleaning, enhanced SEO keywords. New updates: Book Now form updated with AC Foam Jet Service (Soda removed), Call/WhatsApp icons with vibration+shining animation, only Split AC services mentioned (other AC types removed), price list added (AC Water Jet ₹499, AC Foam Jet ₹599, AC Repair from ₹200, AC Installation ₹1499, AC Uninstallation ₹599, AC Gas Refilling ₹3499), Google Business profile icon/link added. Latest: Adding Sofa/Carpet/Chair/Mattress deep cleaning service (Sofa ₹90/running feet), enhanced SEO with 'best AC service near me' and related top keywords.",
+  "architectural_notes": [
+    "Project is a business website for AC service & repair company named 'Magic AC Service & Repair'",
+    "Contact: 80002 62644; WhatsApp integration required",
+    "Instagram profile: https://www.instagram.com/magical_sofa_cleaning (add icon/link in footer or header)",
+    "Only Split AC services are offered; remove all references to other AC types (window, cassette, etc.)",
+    "Sofa/Carpet/Chair/Mattress deep cleaning services added; Sofa priced at ₹90/running feet for deep cleaning"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Professional sofa deep cleaning service image showing a technician cleaning a sofa with foam/spray equipment in a home setting, warm lighting, clean and trustworthy aesthetic (sofa-cleaning-hero.dim_800x500.jpg)\n- Icon-style flat illustration of a sofa being cleaned with bubbles/foam for a service card (sofa-icon.dim_200x200.png)\n- Icon-style flat illustration of a carpet being cleaned with a cleaning machine for a service card (carpet-icon.dim_200x200.png)\n- Icon-style flat illustration of a mattress being cleaned for a service card (mattress-icon.dim_200x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-with-the-business-name-magic-ac-service-repair-a-bold-tagline-emphasizing-fast-reliable-ac-service-in-ahmedabad-gandhinagar-a-prominent-book-now-call-to-action-button-that-scrolls-to-the-contact-form-and-the-phone-number-80002-62644-displayed-as-a-clickable-tel-link",
+      "title": "Create a Hero section with the business name 'Magic AC Service & Repair', a bold tagline emphasizing fast, reliable AC service in Ahmedabad & Gandhinagar, a prominent 'Book Now' call-to-action button that scrolls to the contact form, and the phone number 80002 62644 displayed as a clickable tel: link.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-section-with-cards-for-the-following-ac-services-ac-installation-ac-repair-gas-refilling-jet-pump-deep-cleaning-soda-deep-cleaning-and-annual-maintenance-contract-amc-each-card-should-have-an-icon-service-title-and-a-short-description",
+      "title": "Create a Services section with cards for the following AC services: AC Installation, AC Repair, Gas Refilling, Jet Pump Deep Cleaning, Soda Deep Cleaning, and Annual Maintenance Contract (AMC). Each card should have an icon, service title, and a short description.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-floating-whatsapp-button-fixed-to-the-bottom-right-corner-of-every-page-that-opens-a-whatsapp-chat-link-https-wa-me-918000262644-in-a-new-tab-also-include-a-whatsapp-link-in-the-contact-section",
+      "title": "Add a floating WhatsApp button fixed to the bottom-right corner of every page that opens a WhatsApp chat link (https://wa.me/918000262644) in a new tab. Also include a WhatsApp link in the contact section.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-service-areas-section-listing-all-major-areas-of-ahmedabad-including-satellite-bopal-prahlad-nagar-vastrapur-navrangpura-maninagar-ghatlodia-chandkheda-nikol-naroda-vastral-thaltej-sg-highway-shela-motera-sabarmati-vejalpur-isanpur-etc-and-all-major-areas-of-gandhinagar-sector-1-30-infocity-adalaj-kudasan-sargasan-pethapur-uvarsad-etc-to-maximize-local-seo-coverage",
+      "title": "Create a 'Service Areas' section listing all major areas of Ahmedabad (including Satellite, Bopal, Prahlad Nagar, Vastrapur, Navrangpura, Maninagar, Ghatlodia, Chandkheda, Nikol, Naroda, Vastral, Thaltej, SG Highway, Shela, Motera, Sabarmati, Vejalpur, Isanpur, etc.) and all major areas of Gandhinagar (Sector 1–30, Infocity, Adalaj, Kudasan, Sargasan, Pethapur, Uvarsad, etc.) to maximize local SEO coverage.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-booking-section-with-the-phone-number-80002-62644-clickable-a-whatsapp-link-a-simple-booking-inquiry-form-name-phone-area-service-type-submit-button-and-business-hours",
+      "title": "Add a Contact & Booking section with the phone number 80002 62644 (clickable), a WhatsApp link, a simple booking inquiry form (name, phone, area, service type, submit button), and business hours.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-trust-why-choose-us-section-with-badges-icons-highlighting-10-years-experience-5000-happy-customers-same-day-service-certified-technicians-all-brands-serviced-and-affordable-pricing",
+      "title": "Add a Trust & Why Choose Us section with badges/icons highlighting: 10+ Years Experience, 5000+ Happy Customers, Same Day Service, Certified Technicians, All Brands Serviced, and Affordable Pricing.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-sticky-navigation-bar-with-the-business-logo-name-navigation-links-home-services-service-areas-contact-the-phone-number-80002-62644-and-a-book-now-button-navigation-should-be-responsive-with-a-hamburger-menu-on-mobile",
+      "title": "Add a sticky navigation bar with the business logo/name, navigation links (Home, Services, Service Areas, Contact), the phone number 80002 62644, and a 'Book Now' button. Navigation should be responsive with a hamburger menu on mobile.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-modern-cool-toned-visual-theme-using-deep-ocean-blue-0a2540-ice-white-f0f8ff-and-electric-cyan-00d4ff-as-primary-colors-use-clean-sans-serif-typography-smooth-hover-animations-on-cards-and-buttons-subtle-gradient-backgrounds-and-professional-ac-cooling-iconography-throughout-the-overall-aesthetic-should-feel-premium-trustworthy-and-tech-forward",
+      "title": "Apply a modern, cool-toned visual theme using Deep Ocean Blue (#0A2540), Ice White (#F0F8FF), and Electric Cyan (#00D4FF) as primary colors. Use clean sans-serif typography, smooth hover animations on cards and buttons, subtle gradient backgrounds, and professional AC/cooling iconography throughout. The overall aesthetic should feel premium, trustworthy, and tech-forward.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-seo-meta-tags-in-the-html-head-including-title-magic-ac-service-repair-ahmedabad-gandhinagar-ac-installation-repair-gas-refilling-a-meta-description-mentioning-key-services-and-areas-and-keywords-covering-ac-service-repair-installation-gas-refilling-deep-cleaning-for-ahmedabad-and-gandhinagar",
+      "title": "Add SEO meta tags in the HTML head including title 'Magic AC Service & Repair – Ahmedabad & Gandhinagar | AC Installation, Repair, Gas Refilling', a meta description mentioning key services and areas, and keywords covering AC service, repair, installation, gas refilling, deep cleaning for Ahmedabad and Gandhinagar.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-services-section-remove-the-soda-deep-cleaning-service-card-and-replace-it-with-a-new-ac-foam-water-jet-service-card-that-includes-an-appropriate-icon-the-title-ac-foam-water-jet-service-and-a-short-description-highlighting-deep-foam-cleaning-for-all-ac-types",
+      "title": "In the Services section, remove the 'Soda Deep Cleaning' service card and replace it with a new 'AC Foam Water Jet Service' card that includes an appropriate icon, the title 'AC Foam Water Jet Service', and a short description highlighting deep foam cleaning for all AC types.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-service-areas-section-visually-highlight-the-following-areas-as-top-same-day-service-priority-zones-with-a-distinct-badge-or-accent-color-nikol-naroda-bapunagar-hiravadi-odhav-kubernagar-krishnanagar-vastral-nana-chiloda-hanspura-kathvada-add-a-callout-or-sub-heading-in-the-section-indicating-same-day-guaranteed-service-for-these-areas",
+      "title": "In the Service Areas section, visually highlight the following areas as 'Top Same-Day Service' priority zones with a distinct badge or accent color: Nikol, Naroda, Bapunagar, Hiravadi, Odhav, Kubernagar, Krishnanagar, Vastral, Nana Chiloda, Hanspura, Kathvada. Add a callout or sub-heading in the section indicating same-day guaranteed service for these areas.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-ac-jet-service-in-action-gallery-section-between-the-services-and-trustbadges-sections-it-should-display-live-action-images-of-ac-foam-water-jet-service-being-performed-using-the-generated-images-ac-jet-action-1-dim-800x600-jpg-ac-jet-action-2-dim-800x600-jpg-and-a-before-after-comparison-panel-showing-before-and-after-results-using-generated-images-ac-before-dim-600x400-jpg-ac-after-dim-600x400-jpg-use-a-side-by-side-or-slider-layout-for-the-before-after-images-with-labels-before-and-after",
+      "title": "Add a new 'AC Jet Service in Action' gallery section between the Services and TrustBadges sections. It should display live/action images of AC foam water jet service being performed (using the generated images: ac-jet-action-1.dim_800x600.jpg, ac-jet-action-2.dim_800x600.jpg) and a Before & After comparison panel showing before and after results (using generated images: ac-before.dim_600x400.jpg, ac-after.dim_600x400.jpg). Use a side-by-side or slider layout for the before/after images with labels 'Before' and 'After'.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-instagram-icon-link-to-https-www-instagram-com-magical-sofa-cleaning-igsh-mw42bhiweg9ozdv0bq-in-both-the-footer-and-the-navbar-social-icons-area-the-icon-should-open-in-a-new-tab-use-the-instagram-brand-icon-e-g-from-lucide-react-or-an-svg",
+      "title": "Add an Instagram icon link to https://www.instagram.com/magical_sofa_cleaning?igsh=MW42bHIweG9oZDV0bQ== in both the Footer and the Navbar (social icons area). The icon should open in a new tab. Use the Instagram brand icon (e.g., from lucide-react or an SVG).",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-enhance-the-seo-meta-tags-in-frontend-index-html-to-include-top-notch-keywords-covering-ac-foam-water-jet-service-ac-jet-cleaning-ahmedabad-ac-jet-cleaning-gandhinagar-same-day-ac-service-nikol-same-day-ac-service-naroda-ac-service-bapunagar-ac-service-hiravadi-ac-service-odhav-ac-service-kubernagar-ac-service-krishnanagar-ac-service-vastral-ac-service-nana-chiloda-ac-service-hanspura-ac-service-kathvada-foam-jet-ac-cleaning-near-me-best-ac-cleaning-service-ahmedabad-update-the-meta-description-to-mention-ac-foam-water-jet-service-and-the-priority-same-day-service-areas",
+      "title": "Enhance the SEO meta tags in frontend/index.html to include top-notch keywords covering: AC foam water jet service, AC jet cleaning Ahmedabad, AC jet cleaning Gandhinagar, same-day AC service Nikol, same-day AC service Naroda, AC service Bapunagar, AC service Hiravadi, AC service Odhav, AC service Kubernagar, AC service Krishnanagar, AC service Vastral, AC service Nana Chiloda, AC service Hanspura, AC service Kathvada, foam jet AC cleaning near me, best AC cleaning service Ahmedabad. Update the meta description to mention AC foam water jet service and the priority same-day service areas.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-contact-booking-section-s-service-type-dropdown-replace-soda-deep-cleaning-with-ac-foam-water-jet-service-as-a-selectable-option-ensure-the-dropdown-now-includes-ac-water-jet-service-ac-foam-water-jet-service-ac-repair-ac-installation-ac-uninstallation-ac-gas-refilling-and-amc",
+      "title": "In the Contact & Booking section's service type dropdown, replace 'Soda Deep Cleaning' with 'AC Foam Water Jet Service' as a selectable option. Ensure the dropdown now includes: AC Water Jet Service, AC Foam Water Jet Service, AC Repair, AC Installation, AC Uninstallation, AC Gas Refilling, and AMC.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-css-vibration-shake-animation-and-a-shining-glowing-pulse-animation-to-the-call-button-tel-link-and-the-whatsapp-button-icon-across-the-entire-website-navbar-hero-contactbooking-section-and-the-floating-whatsapp-button-the-animations-should-loop-continuously-to-draw-attention-to-these-contact-methods",
+      "title": "Add a CSS vibration (shake) animation and a shining/glowing pulse animation to the Call button (tel: link) and the WhatsApp button/icon across the entire website (Navbar, Hero, ContactBooking section, and the floating WhatsApp button). The animations should loop continuously to draw attention to these contact methods.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-website-content-services-section-cards-hero-tagline-contactbooking-section-footer-service-list-and-any-descriptive-text-to-mention-only-split-ac-services-remove-all-references-to-other-ac-types-such-as-window-ac-cassette-ac-tower-ac-ducted-ac-or-generic-all-ac-types-replace-such-mentions-with-split-ac",
+      "title": "Update all website content (Services section cards, Hero tagline, ContactBooking section, Footer service list, and any descriptive text) to mention only Split AC services. Remove all references to other AC types such as Window AC, Cassette AC, Tower AC, Ducted AC, or generic 'all AC types'. Replace such mentions with 'Split AC'.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-dedicated-price-list-section-to-the-website-place-it-between-the-services-section-and-the-acjetgallery-section-or-after-services-display-the-following-prices-clearly-with-service-name-and-price-ac-water-jet-service-499-ac-foam-water-jet-service-599-ac-repair-starting-from-200-ac-installation-1499-ac-uninstallation-599-ac-gas-refilling-3499-style-the-section-consistently-with-the-existing-deep-ocean-blue-electric-cyan-theme-using-cards-or-a-table-layout",
+      "title": "Add a dedicated Price List section to the website (place it between the Services section and the ACJetGallery section, or after Services). Display the following prices clearly with service name and price: AC Water Jet Service – ₹499, AC Foam Water Jet Service – ₹599, AC Repair – Starting from ₹200, AC Installation – ₹1499, AC Uninstallation – ₹599, AC Gas Refilling – ₹3499. Style the section consistently with the existing Deep Ocean Blue / Electric Cyan theme, using cards or a table layout.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-google-business-profile-icon-link-using-the-url-https-share-google-tplsmfkoqovmvraqm-in-both-the-footer-alongside-the-existing-instagram-whatsapp-phone-links-and-the-navbar-social-icons-area-use-a-google-g-logo-svg-or-a-map-pin-location-icon-styled-in-google-brand-colors-the-link-must-open-in-a-new-tab",
+      "title": "Add a Google Business Profile icon/link using the URL https://share.google/TpLSMFkoqoVMvRAQm in both the Footer (alongside the existing Instagram/WhatsApp/phone links) and the Navbar social icons area. Use a Google 'G' logo SVG or a map-pin/location icon styled in Google brand colors. The link must open in a new tab.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-sofa-upholstery-deep-cleaning-service-section-to-the-website-the-section-should-showcase-four-cleaning-services-sofa-deep-cleaning-90-per-running-foot-carpet-deep-cleaning-chair-deep-cleaning-and-mattress-deep-cleaning-display-each-service-as-a-card-with-an-appropriate-icon-service-title-short-description-and-pricing-where-applicable-place-this-section-after-the-existing-services-section-before-pricelist-or-acjetgallery-style-it-consistently-with-the-existing-deep-ocean-blue-electric-cyan-theme",
+      "title": "Add a new 'Sofa & Upholstery Deep Cleaning' service section to the website. The section should showcase four cleaning services: Sofa Deep Cleaning (₹90 per running foot), Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning. Display each service as a card with an appropriate icon, service title, short description, and pricing where applicable. Place this section after the existing Services section (before PriceList or ACJetGallery). Style it consistently with the existing Deep Ocean Blue / Electric Cyan theme.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-sofa-deep-cleaning-carpet-deep-cleaning-chair-deep-cleaning-and-mattress-deep-cleaning-as-selectable-options-in-the-contact-booking-section-s-service-type-dropdown-alongside-the-existing-ac-service-options",
+      "title": "Add 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning' as selectable options in the Contact & Booking section's service type dropdown alongside the existing AC service options.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-sofa-deep-cleaning-pricing-entry-90-per-running-foot-to-the-existing-pricelist-section-alongside-the-ac-service-prices-also-add-entries-for-carpet-deep-cleaning-chair-deep-cleaning-and-mattress-deep-cleaning-with-appropriate-pricing-labels-e-g-price-on-request-or-a-standard-rate-if-known-style-the-new-entries-consistently-with-the-existing-price-cards",
+      "title": "Add Sofa Deep Cleaning pricing entry (₹90 per running foot) to the existing PriceList section, alongside the AC service prices. Also add entries for Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning with appropriate pricing labels (e.g., 'Price on Request' or a standard rate if known). Style the new entries consistently with the existing price cards.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-enhance-the-seo-meta-tags-in-frontend-index-html-to-add-top-notch-high-traffic-keywords-including-best-ac-service-near-me-best-ac-repair-near-me-ac-service-near-me-ahmedabad-ac-repair-near-me-ahmedabad-ac-service-near-me-gandhinagar-split-ac-service-near-me-sofa-cleaning-near-me-ahmedabad-sofa-deep-cleaning-ahmedabad-sofa-cleaning-gandhinagar-carpet-cleaning-ahmedabad-mattress-cleaning-ahmedabad-chair-cleaning-ahmedabad-sofa-cleaning-per-running-foot-ahmedabad-best-sofa-cleaning-service-ahmedabad-upholstery-cleaning-ahmedabad-home-cleaning-service-ahmedabad-update-the-meta-description-to-also-mention-sofa-carpet-chair-and-mattress-deep-cleaning-services-alongside-the-ac-services-update-the-page-title-or-add-alternate-title-tags-if-beneficial-for-seo",
+      "title": "Enhance the SEO meta tags in frontend/index.html to add top-notch, high-traffic keywords including: 'best AC service near me', 'best AC repair near me', 'AC service near me Ahmedabad', 'AC repair near me Ahmedabad', 'AC service near me Gandhinagar', 'split AC service near me', 'sofa cleaning near me Ahmedabad', 'sofa deep cleaning Ahmedabad', 'sofa cleaning Gandhinagar', 'carpet cleaning Ahmedabad', 'mattress cleaning Ahmedabad', 'chair cleaning Ahmedabad', 'sofa cleaning per running foot Ahmedabad', 'best sofa cleaning service Ahmedabad', 'upholstery cleaning Ahmedabad', 'home cleaning service Ahmedabad'. Update the meta description to also mention sofa, carpet, chair, and mattress deep cleaning services alongside the AC services. Update the page title or add alternate title tags if beneficial for SEO.",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Contact number (80002 62644) prominently displayed",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "WhatsApp floating/link button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Book Now button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "SEO keywords for all Ahmedabad and Gandhinagar areas",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Modern website design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Remove Soda Deep Cleaning service; add AC Foam Water Jet Service as a new service card",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Highlight top/same-day service for areas: Nikol, Naroda, Bapunagar, Hiravadi, Odhav, Kubernagar, Krishnanagar, Vastral, Nana Chiloda, Hanspura, Kathvada",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add live/action images of AC foam water jet service in action",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add before & after images section for AC service results",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Add Instagram icon/link to https://www.instagram.com/magical_sofa_cleaning?igsh=MW42bHIweG9oZDV0bQ==",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Enhance SEO with top-notch keywords covering all service areas and AC foam water jet service",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Update Book Now form: replace Soda Deep Cleaning with AC Foam Water Jet Service in service type dropdown",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Add vibration and shining animation effects to Call and WhatsApp icons/buttons on the website",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Update website content to mention only Split AC services; remove references to other AC types (window AC, cassette, etc.)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Add price list section: AC Water Jet Service ₹499, AC Foam Water Jet Service ₹599, AC Repair from ₹200, AC Installation ₹1499, AC Uninstallation ₹599, AC Gas Refilling ₹3499",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Add Google Business profile icon/link (https://share.google/TpLSMFkoqoVMvRAQm) to website (footer/navbar)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Add Sofa/Carpet/Chair/Mattress deep cleaning service section with pricing (Sofa ₹90/running feet for deep cleaning)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Add top-notch SEO keywords: 'best AC service near me', 'best AC repair near me', and related high-traffic local search terms",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Magic AC Service & Repair",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

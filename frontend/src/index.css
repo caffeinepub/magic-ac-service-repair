@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+
+        /* Deep Ocean Blue palette */
+        --background: 0.97 0.008 220;
+        --foreground: 0.15 0.04 240;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0.04 240;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0.04 240;
+        --primary: 0.22 0.07 240;
+        --primary-foreground: 0.98 0 0;
+        --secondary: 0.92 0.02 220;
+        --secondary-foreground: 0.22 0.07 240;
+        --muted: 0.94 0.01 220;
+        --muted-foreground: 0.5 0.03 230;
+        --accent: 0.75 0.18 195;
+        --accent-foreground: 0.1 0.05 240;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.88 0.02 220;
+        --input: 0.88 0.02 220;
+        --ring: 0.75 0.18 195;
+        --chart-1: 0.646 0.222 41.116;
+        --chart-2: 0.6 0.118 184.704;
+        --chart-3: 0.398 0.07 227.392;
+        --chart-4: 0.828 0.189 84.429;
+        --chart-5: 0.769 0.188 70.08;
+        --sidebar: 0.985 0 0;
+        --sidebar-foreground: 0.145 0 0;
+        --sidebar-primary: 0.205 0 0;
+        --sidebar-primary-foreground: 0.985 0 0;
+        --sidebar-accent: 0.97 0 0;
+        --sidebar-accent-foreground: 0.205 0 0;
+        --sidebar-border: 0.922 0 0;
+        --sidebar-ring: 0.708 0 0;
+
+        /* Brand tokens */
+        --deep-blue: 0.18 0.08 245;
+        --cyan: 0.78 0.16 195;
+        --ice-white: 0.97 0.008 220;
+    }
+
+    .dark {
+        --background: 0.12 0.04 240;
+        --foreground: 0.95 0.01 220;
+        --card: 0.18 0.05 240;
+        --card-foreground: 0.95 0.01 220;
+        --popover: 0.22 0.05 240;
+        --popover-foreground: 0.95 0.01 220;
+        --primary: 0.78 0.16 195;
+        --primary-foreground: 0.1 0.05 240;
+        --secondary: 0.25 0.05 240;
+        --secondary-foreground: 0.95 0.01 220;
+        --muted: 0.25 0.04 240;
+        --muted-foreground: 0.65 0.03 230;
+        --accent: 0.78 0.16 195;
+        --accent-foreground: 0.1 0.05 240;
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.205 0 0;
+        --border: 1 0 0 / 10%;
+        --input: 1 0 0 / 15%;
+        --ring: 0.78 0.16 195;
+        --sidebar: 0.205 0 0;
+        --sidebar-foreground: 0.985 0 0;
+        --sidebar-primary: 0.488 0.243 264.376;
+        --sidebar-primary-foreground: 0.985 0 0;
+        --sidebar-accent: 0.269 0 0;
+        --sidebar-accent-foreground: 0.985 0 0;
+        --sidebar-border: 1 0 0 / 10%;
+        --sidebar-ring: 0.439 0 0;
+    }
+
+    * {
+        @apply border-border;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', sans-serif;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Poppins', sans-serif;
+    }
+}
+
+@layer utilities {
+    .text-gradient-cyan {
+        background: linear-gradient(135deg, oklch(0.78 0.16 195), oklch(0.65 0.2 210));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .bg-hero-gradient {
+        background: linear-gradient(135deg, oklch(0.14 0.08 245) 0%, oklch(0.20 0.10 240) 50%, oklch(0.16 0.09 255) 100%);
+    }
+
+    .bg-section-gradient {
+        background: linear-gradient(180deg, oklch(0.97 0.008 220) 0%, oklch(0.94 0.015 220) 100%);
+    }
+
+    .card-hover {
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-hover:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 20px 40px oklch(0.18 0.08 245 / 0.15);
+    }
+
+    .btn-cyan {
+        background: linear-gradient(135deg, oklch(0.78 0.16 195), oklch(0.68 0.20 205));
+        color: oklch(0.1 0.05 240);
+        font-weight: 700;
+        transition: all 0.2s ease;
+    }
+
+    .btn-cyan:hover {
+        background: linear-gradient(135deg, oklch(0.82 0.16 195), oklch(0.72 0.20 205));
+        box-shadow: 0 8px 24px oklch(0.78 0.16 195 / 0.4);
+        transform: translateY(-2px);
+    }
+
+    .whatsapp-pulse {
+        animation: whatsapp-pulse 2s infinite;
+    }
+
+    @keyframes whatsapp-pulse {
+        0% { box-shadow: 0 0 0 0 oklch(0.55 0.2 145 / 0.7); }
+        70% { box-shadow: 0 0 0 12px oklch(0.55 0.2 145 / 0); }
+        100% { box-shadow: 0 0 0 0 oklch(0.55 0.2 145 / 0); }
+    }
+
+    /* Shake / vibration animation for Call buttons */
+    .animate-shake {
+        animation: shake 1.2s ease-in-out infinite;
+    }
+
+    @keyframes shake {
+        0%   { transform: translateX(0); }
+        10%  { transform: translateX(-3px) rotate(-1deg); }
+        20%  { transform: translateX(3px) rotate(1deg); }
+        30%  { transform: translateX(-3px) rotate(-1deg); }
+        40%  { transform: translateX(3px) rotate(1deg); }
+        50%  { transform: translateX(-2px); }
+        60%  { transform: translateX(2px); }
+        70%  { transform: translateX(-1px); }
+        80%  { transform: translateX(1px); }
+        90%  { transform: translateX(0); }
+        100% { transform: translateX(0); }
+    }
+
+    /* Glow pulse / shining animation for WhatsApp buttons */
+    .animate-glow-pulse {
+        animation: glow-pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes glow-pulse {
+        0%   { box-shadow: 0 0 0 0 oklch(0.55 0.2 145 / 0.8), 0 0 8px 2px oklch(0.55 0.2 145 / 0.4); transform: scale(1); }
+        40%  { box-shadow: 0 0 0 10px oklch(0.55 0.2 145 / 0.3), 0 0 20px 6px oklch(0.55 0.2 145 / 0.5); transform: scale(1.06); }
+        70%  { box-shadow: 0 0 0 18px oklch(0.55 0.2 145 / 0); transform: scale(1.03); }
+        100% { box-shadow: 0 0 0 0 oklch(0.55 0.2 145 / 0), 0 0 8px 2px oklch(0.55 0.2 145 / 0.4); transform: scale(1); }
+    }
+
+    .section-title {
+        font-family: 'Poppins', sans-serif;
+        font-weight: 700;
+    }
+
+    .area-tag {
+        transition: all 0.2s ease;
+    }
+
+    .area-tag:hover {
+        transform: scale(1.05);
+    }
+}

@@ -1,0 +1,106 @@
+{
+  "kind": "build_request",
+  "title": "Add Sofa/Carpet/Chair/Mattress Cleaning Service & Enhanced SEO Keywords",
+  "projectName": "Magic AC Service & Repair",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-20",
+      "text": "Add a new 'Sofa & Upholstery Deep Cleaning' service section to the website. The section should showcase four cleaning services: Sofa Deep Cleaning (₹90 per running foot), Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning. Display each service as a card with an appropriate icon, service title, short description, and pricing where applicable. Place this section after the existing Services section (before PriceList or ACJetGallery). Style it consistently with the existing Deep Ocean Blue / Electric Cyan theme.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Sofa cleaning nu ek service add karvani che",
+          "Sofa, carpet, chair, mattress  cleaning",
+          "Sofa only 90rs running feet price deep cleaning"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A new section titled 'Sofa & Upholstery Deep Cleaning' is visible on the page",
+        "Cards for Sofa Deep Cleaning, Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning are displayed",
+        "Sofa Deep Cleaning card shows pricing of ₹90 per running foot",
+        "Each card has an icon, service title, and short description",
+        "Section is placed after the AC Services section",
+        "Section styling matches the existing Deep Ocean Blue / Electric Cyan theme"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Add 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning' as selectable options in the Contact & Booking section's service type dropdown alongside the existing AC service options.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Sofa, carpet, chair, mattress  cleaning"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The booking form service type dropdown includes 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning' as options",
+        "All existing AC service options remain intact in the dropdown"
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "text": "Add Sofa Deep Cleaning pricing entry (₹90 per running foot) to the existing PriceList section, alongside the AC service prices. Also add entries for Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning with appropriate pricing labels (e.g., 'Price on Request' or a standard rate if known). Style the new entries consistently with the existing price cards.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Sofa only 90rs running feet price deep cleaning"
+        ]
+      },
+      "acceptanceCriteria": [
+        "PriceList section includes a card for 'Sofa Deep Cleaning – ₹90/running foot'",
+        "PriceList section includes cards for Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning",
+        "New price cards match the visual style of existing AC service price cards"
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "text": "Enhance the SEO meta tags in frontend/index.html to add top-notch, high-traffic keywords including: 'best AC service near me', 'best AC repair near me', 'AC service near me Ahmedabad', 'AC repair near me Ahmedabad', 'AC service near me Gandhinagar', 'split AC service near me', 'sofa cleaning near me Ahmedabad', 'sofa deep cleaning Ahmedabad', 'sofa cleaning Gandhinagar', 'carpet cleaning Ahmedabad', 'mattress cleaning Ahmedabad', 'chair cleaning Ahmedabad', 'sofa cleaning per running foot Ahmedabad', 'best sofa cleaning service Ahmedabad', 'upholstery cleaning Ahmedabad', 'home cleaning service Ahmedabad'. Update the meta description to also mention sofa, carpet, chair, and mattress deep cleaning services alongside the AC services. Update the page title or add alternate title tags if beneficial for SEO.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "full seo topnotch Keywords add",
+          "Best ac service near me"
+        ]
+      },
+      "acceptanceCriteria": [
+        "frontend/index.html meta keywords include 'best AC service near me', 'best AC repair near me', and all listed sofa/upholstery cleaning keywords",
+        "Meta description is updated to mention sofa, carpet, chair, and mattress deep cleaning in addition to AC services",
+        "All existing SEO keywords and structured data are preserved"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not remove or modify any existing AC service sections, price cards, or SEO keywords already present",
+    "Do not edit files listed in frontend.immutablePaths",
+    "Maintain the existing Deep Ocean Blue (#0A2540), Ice White (#F0F8FF), Electric Cyan (#00D4FF) color theme",
+    "All user-facing text must be in English"
+  ],
+  "nonGoals": [
+    "Adding a backend booking or form submission system",
+    "Changing any existing AC service content or animations",
+    "Adding real-time chat or notification features",
+    "Modifying the Navbar layout or existing social links"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional sofa deep cleaning service image showing a technician cleaning a sofa with foam/spray equipment in a home setting, warm lighting, clean and trustworthy aesthetic (sofa-cleaning-hero.dim_800x500.jpg)",
+      "Icon-style flat illustration of a sofa being cleaned with bubbles/foam for a service card (sofa-icon.dim_200x200.png)",
+      "Icon-style flat illustration of a carpet being cleaned with a cleaning machine for a service card (carpet-icon.dim_200x200.png)",
+      "Icon-style flat illustration of a mattress being cleaned for a service card (mattress-icon.dim_200x200.png)"
+    ],
+    "edits": []
+  }
+}

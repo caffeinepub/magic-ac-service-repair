@@ -1,0 +1,78 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-a-new-sofa-upholstery-deep-cleaning-service-section-to-the-website-the-section-should-showcase-four-cleaning-services-sofa-deep-cleaning-90-per-running-foot-carpet-deep-cleaning-chair-deep-cleaning-and-mattress-deep-cleaning-display-each-service-as-a-card-with-an-appropriate-icon-service-title-short-description-and-pricing-where-applicable-place-this-section-after-the-existing-services-section-before-pricelist-or-acjetgallery-style-it-consistently-with-the-existing-deep-ocean-blue-electric-cyan-theme",
+      "featureTitle": "Add a new 'Sofa & Upholstery Deep Cleaning' service section to the website. The section should showcase four cleaning services: Sofa Deep Cleaning (₹90 per running foot), Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning. Display each service as a card with an appropriate icon, service title, short description, and pricing where applicable. Place this section after the existing Services section (before PriceList or ACJetGallery). Style it consistently with the existing Deep Ocean Blue / Electric Cyan theme.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/UpholsteryServices.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-sofa-deep-cleaning-carpet-deep-cleaning-chair-deep-cleaning-and-mattress-deep-cleaning-as-selectable-options-in-the-contact-booking-section-s-service-type-dropdown-alongside-the-existing-ac-service-options",
+      "featureTitle": "Add 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning' as selectable options in the Contact & Booking section's service type dropdown alongside the existing AC service options.",
+      "files": [
+        "frontend/src/components/ContactBooking.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-sofa-deep-cleaning-pricing-entry-90-per-running-foot-to-the-existing-pricelist-section-alongside-the-ac-service-prices-also-add-entries-for-carpet-deep-cleaning-chair-deep-cleaning-and-mattress-deep-cleaning-with-appropriate-pricing-labels-e-g-price-on-request-or-a-standard-rate-if-known-style-the-new-entries-consistently-with-the-existing-price-cards",
+      "featureTitle": "Add Sofa Deep Cleaning pricing entry (₹90 per running foot) to the existing PriceList section, alongside the AC service prices. Also add entries for Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning with appropriate pricing labels (e.g., 'Price on Request' or a standard rate if known). Style the new entries consistently with the existing price cards.",
+      "files": [
+        "frontend/src/components/PriceList.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-22"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-enhance-the-seo-meta-tags-in-frontend-index-html-to-add-top-notch-high-traffic-keywords-including-best-ac-service-near-me-best-ac-repair-near-me-ac-service-near-me-ahmedabad-ac-repair-near-me-ahmedabad-ac-service-near-me-gandhinagar-split-ac-service-near-me-sofa-cleaning-near-me-ahmedabad-sofa-deep-cleaning-ahmedabad-sofa-cleaning-gandhinagar-carpet-cleaning-ahmedabad-mattress-cleaning-ahmedabad-chair-cleaning-ahmedabad-sofa-cleaning-per-running-foot-ahmedabad-best-sofa-cleaning-service-ahmedabad-upholstery-cleaning-ahmedabad-home-cleaning-service-ahmedabad-update-the-meta-description-to-also-mention-sofa-carpet-chair-and-mattress-deep-cleaning-services-alongside-the-ac-services-update-the-page-title-or-add-alternate-title-tags-if-beneficial-for-seo",
+      "featureTitle": "Enhance the SEO meta tags in frontend/index.html to add top-notch, high-traffic keywords including: 'best AC service near me', 'best AC repair near me', 'AC service near me Ahmedabad', 'AC repair near me Ahmedabad', 'AC service near me Gandhinagar', 'split AC service near me', 'sofa cleaning near me Ahmedabad', 'sofa deep cleaning Ahmedabad', 'sofa cleaning Gandhinagar', 'carpet cleaning Ahmedabad', 'mattress cleaning Ahmedabad', 'chair cleaning Ahmedabad', 'sofa cleaning per running foot Ahmedabad', 'best sofa cleaning service Ahmedabad', 'upholstery cleaning Ahmedabad', 'home cleaning service Ahmedabad'. Update the meta description to also mention sofa, carpet, chair, and mattress deep cleaning services alongside the AC services. Update the page title or add alternate title tags if beneficial for SEO.",
+      "files": [
+        "frontend/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-23"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
