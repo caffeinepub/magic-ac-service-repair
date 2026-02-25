@@ -1,105 +1,82 @@
 {
   "kind": "build_request",
-  "title": "Add Sofa/Carpet/Chair/Mattress Cleaning Service & Enhanced SEO Keywords",
-  "projectName": "Magic AC Service & Repair",
+  "title": "Add floating Call button, replace WhatsApp icon with official brand icon, add 5-star reviews section",
+  "projectName": "Magic AC Service",
   "priority": "normal",
   "requirements": [
     {
-      "id": "REQ-20",
-      "text": "Add a new 'Sofa & Upholstery Deep Cleaning' service section to the website. The section should showcase four cleaning services: Sofa Deep Cleaning (₹90 per running foot), Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning. Display each service as a card with an appropriate icon, service title, short description, and pricing where applicable. Place this section after the existing Services section (before PriceList or ACJetGallery). Style it consistently with the existing Deep Ocean Blue / Electric Cyan theme.",
+      "id": "REQ-27",
+      "text": "Add a floating Call button displayed alongside the existing floating WhatsApp button in the bottom-right corner of every page. The Call button should link to tel:+918000262644, display a phone icon, use the same vibration/pulse animation already applied to other call buttons on the site, and be styled consistently with the existing Deep Ocean Blue / Electric Cyan theme. Both the Call and WhatsApp floating buttons should be visible on all screen sizes.",
       "target": "frontend",
       "source": {
         "messageIds": [
           "msg-1"
         ],
         "quotes": [
-          "Sofa cleaning nu ek service add karvani che",
-          "Sofa, carpet, chair, mattress  cleaning",
-          "Sofa only 90rs running feet price deep cleaning"
+          "WhatsApp ni sathe display ma call nu button add"
         ]
       },
       "acceptanceCriteria": [
-        "A new section titled 'Sofa & Upholstery Deep Cleaning' is visible on the page",
-        "Cards for Sofa Deep Cleaning, Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning are displayed",
-        "Sofa Deep Cleaning card shows pricing of ₹90 per running foot",
-        "Each card has an icon, service title, and short description",
-        "Section is placed after the AC Services section",
-        "Section styling matches the existing Deep Ocean Blue / Electric Cyan theme"
+        "A floating Call button appears next to the floating WhatsApp button in the bottom-right corner on all pages",
+        "Clicking the Call button initiates a phone call to +918000262644 via tel: link",
+        "The Call button displays a phone/call icon",
+        "The Call button has the same vibration and glow/pulse animation as other call buttons on the site",
+        "Both floating buttons (Call and WhatsApp) are visible and usable on mobile and desktop"
       ]
     },
     {
-      "id": "REQ-21",
-      "text": "Add 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning' as selectable options in the Contact & Booking section's service type dropdown alongside the existing AC service options.",
+      "id": "REQ-28",
+      "text": "Replace the current WhatsApp icon used in the floating WhatsApp button and throughout the site (Navbar, Hero, ContactBooking, Footer) with the official WhatsApp brand SVG icon (green logo with white phone handset inside). Ensure the icon is recognizable as the real WhatsApp brand icon rather than a generic messaging icon.",
       "target": "frontend",
       "source": {
         "messageIds": [
           "msg-1"
         ],
         "quotes": [
-          "Sofa, carpet, chair, mattress  cleaning"
+          "WhatsApp nu icon chang original icon add"
         ]
       },
       "acceptanceCriteria": [
-        "The booking form service type dropdown includes 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning' as options",
-        "All existing AC service options remain intact in the dropdown"
+        "The floating WhatsApp button uses the official WhatsApp brand SVG icon (green background with white phone/chat icon)",
+        "All other WhatsApp links/buttons across the site (Navbar, Hero, ContactBooking, Footer) also use the official WhatsApp brand icon",
+        "The icon is clearly recognizable as the official WhatsApp logo"
       ]
     },
     {
-      "id": "REQ-22",
-      "text": "Add Sofa Deep Cleaning pricing entry (₹90 per running foot) to the existing PriceList section, alongside the AC service prices. Also add entries for Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning with appropriate pricing labels (e.g., 'Price on Request' or a standard rate if known). Style the new entries consistently with the existing price cards.",
+      "id": "REQ-29",
+      "text": "Add a new '5-Star Reviews' testimonials section to the website, placed between the TrustBadges section and the FAQ section (or before the ServiceAreas section). Display at least 6 customer review cards, each showing: a 5-star rating (★★★★★), customer name, area (at least 2 reviews from Nikol and 2 from Naroda), and a short testimonial comment about the AC or cleaning service. Style the section consistently with the existing Deep Ocean Blue / Electric Cyan theme. Include translations for all three languages (English, Hindi, Gujarati) using the existing LanguageContext/translations system.",
       "target": "frontend",
       "source": {
         "messageIds": [
           "msg-1"
         ],
         "quotes": [
-          "Sofa only 90rs running feet price deep cleaning"
+          "5star review add comments ni sathe nikol, naroda"
         ]
       },
       "acceptanceCriteria": [
-        "PriceList section includes a card for 'Sofa Deep Cleaning – ₹90/running foot'",
-        "PriceList section includes cards for Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning",
-        "New price cards match the visual style of existing AC service price cards"
-      ]
-    },
-    {
-      "id": "REQ-23",
-      "text": "Enhance the SEO meta tags in frontend/index.html to add top-notch, high-traffic keywords including: 'best AC service near me', 'best AC repair near me', 'AC service near me Ahmedabad', 'AC repair near me Ahmedabad', 'AC service near me Gandhinagar', 'split AC service near me', 'sofa cleaning near me Ahmedabad', 'sofa deep cleaning Ahmedabad', 'sofa cleaning Gandhinagar', 'carpet cleaning Ahmedabad', 'mattress cleaning Ahmedabad', 'chair cleaning Ahmedabad', 'sofa cleaning per running foot Ahmedabad', 'best sofa cleaning service Ahmedabad', 'upholstery cleaning Ahmedabad', 'home cleaning service Ahmedabad'. Update the meta description to also mention sofa, carpet, chair, and mattress deep cleaning services alongside the AC services. Update the page title or add alternate title tags if beneficial for SEO.",
-      "target": "frontend",
-      "source": {
-        "messageIds": [
-          "msg-1"
-        ],
-        "quotes": [
-          "full seo topnotch Keywords add",
-          "Best ac service near me"
-        ]
-      },
-      "acceptanceCriteria": [
-        "frontend/index.html meta keywords include 'best AC service near me', 'best AC repair near me', and all listed sofa/upholstery cleaning keywords",
-        "Meta description is updated to mention sofa, carpet, chair, and mattress deep cleaning in addition to AC services",
-        "All existing SEO keywords and structured data are preserved"
+        "A testimonials/reviews section is visible on the page between TrustBadges and FAQ (or ServiceAreas)",
+        "At least 6 review cards are displayed, each showing 5 stars, customer name, area, and a comment",
+        "At least 2 reviews mention Nikol as the customer area and at least 2 mention Naroda",
+        "All review text is included in the multi-language translation system and displays correctly in English, Hindi, and Gujarati",
+        "The section is styled consistently with the Deep Ocean Blue / Electric Cyan theme",
+        "Section heading and subtext are translated for all three languages"
       ]
     }
   ],
   "constraints": [
-    "Do not remove or modify any existing AC service sections, price cards, or SEO keywords already present",
-    "Do not edit files listed in frontend.immutablePaths",
-    "Maintain the existing Deep Ocean Blue (#0A2540), Ice White (#F0F8FF), Electric Cyan (#00D4FF) color theme",
-    "All user-facing text must be in English"
+    "Do not modify any files under frontend/src/hooks/ or frontend/src/components/ui/",
+    "Maintain compatibility with the existing LanguageContext and translations.ts i18n system",
+    "Preserve all existing animations (vibration/pulse) on call and WhatsApp elements"
   ],
   "nonGoals": [
-    "Adding a backend booking or form submission system",
-    "Changing any existing AC service content or animations",
-    "Adding real-time chat or notification features",
-    "Modifying the Navbar layout or existing social links"
+    "Adding a backend review submission or storage system",
+    "Integrating real third-party review platforms (Google Reviews API, etc.)",
+    "Changing the overall color theme or layout of existing sections"
   ],
   "imageRequirements": {
     "required": [
-      "Professional sofa deep cleaning service image showing a technician cleaning a sofa with foam/spray equipment in a home setting, warm lighting, clean and trustworthy aesthetic (sofa-cleaning-hero.dim_800x500.jpg)",
-      "Icon-style flat illustration of a sofa being cleaned with bubbles/foam for a service card (sofa-icon.dim_200x200.png)",
-      "Icon-style flat illustration of a carpet being cleaned with a cleaning machine for a service card (carpet-icon.dim_200x200.png)",
-      "Icon-style flat illustration of a mattress being cleaned for a service card (mattress-icon.dim_200x200.png)"
+      "Official WhatsApp brand logo SVG — green rounded square with white phone/chat icon, flat style (whatsapp-icon.dim_64x64.png)"
     ],
     "edits": []
   }

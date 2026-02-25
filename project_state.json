@@ -1,17 +1,18 @@
 {
   "schemaVersion": "1.0.0",
-  "projectStateVersion": 9,
-  "summary": "Professional website for Magic AC Service & Repair. Includes contact number 80002 62644, WhatsApp link, Book Now button, SEO keywords for Ahmedabad and Gandhinagar areas, and a modern design. Updated: Soda Deep Cleaning removed, AC Foam Water Jet Service added, highlighted same-day service for Nikol/Naroda/Bapunagar/Hiravadi/Odhav/Kubernagar/Krishnanagar/Vastral/Nana Chiloda/Hanspura/Kathvada areas, live/action images for AC jet service, before & after images, Instagram icon linking to magical_sofa_cleaning, enhanced SEO keywords. New updates: Book Now form updated with AC Foam Jet Service (Soda removed), Call/WhatsApp icons with vibration+shining animation, only Split AC services mentioned (other AC types removed), price list added (AC Water Jet ₹499, AC Foam Jet ₹599, AC Repair from ₹200, AC Installation ₹1499, AC Uninstallation ₹599, AC Gas Refilling ₹3499), Google Business profile icon/link added. Latest: Adding Sofa/Carpet/Chair/Mattress deep cleaning service (Sofa ₹90/running feet), enhanced SEO with 'best AC service near me' and related top keywords.",
+  "projectStateVersion": 13,
+  "summary": "Professional website for Magic AC Service & Repair. Includes contact number 80002 62644, WhatsApp link, Book Now button, SEO keywords for Ahmedabad and Gandhinagar areas, and a modern design. Updated: Soda Deep Cleaning removed, AC Foam Water Jet Service added, highlighted same-day service for Nikol/Naroda/Bapunagar/Hiravadi/Odhav/Kubernagar/Krishnanagar/Vastral/Nana Chiloda/Hanspura/Kathvada areas, live/action images for AC jet service, before & after images, Instagram icon linking to magical_sofa_cleaning, enhanced SEO keywords. New updates: Book Now form updated with AC Foam Jet Service (Soda removed), Call/WhatsApp icons with vibration+shining animation, only Split AC services mentioned (other AC types removed), price list added, Google Business profile icon/link added. Latest: Added Sofa/Carpet/Chair/Mattress deep cleaning service (Sofa ₹90/running feet), enhanced SEO with top keywords. New: Multi-language support (Hindi/English/Gujarati), top-notch local SEO keywords for Nikol/Naroda and surrounding areas, FAQ/Q&A section added.",
   "architectural_notes": [
     "Project is a business website for AC service & repair company named 'Magic AC Service & Repair'",
     "Contact: 80002 62644; WhatsApp integration required",
     "Instagram profile: https://www.instagram.com/magical_sofa_cleaning (add icon/link in footer or header)",
     "Only Split AC services are offered; remove all references to other AC types (window, cassette, etc.)",
-    "Sofa/Carpet/Chair/Mattress deep cleaning services added; Sofa priced at ₹90/running feet for deep cleaning"
+    "Sofa/Carpet/Chair/Mattress deep cleaning services added; Sofa priced at ₹90/running feet for deep cleaning",
+    "Multi-language support required: Hindi, English, Gujarati with a language toggle/switcher"
   ],
   "known_issues": [],
   "isFixRequest": false,
-  "imageRequirements": "## Required Images\n- Professional sofa deep cleaning service image showing a technician cleaning a sofa with foam/spray equipment in a home setting, warm lighting, clean and trustworthy aesthetic (sofa-cleaning-hero.dim_800x500.jpg)\n- Icon-style flat illustration of a sofa being cleaned with bubbles/foam for a service card (sofa-icon.dim_200x200.png)\n- Icon-style flat illustration of a carpet being cleaned with a cleaning machine for a service card (carpet-icon.dim_200x200.png)\n- Icon-style flat illustration of a mattress being cleaned for a service card (mattress-icon.dim_200x200.png)",
+  "imageRequirements": "## Required Images\n- Official WhatsApp brand logo SVG — green rounded square with white phone/chat icon, flat style (whatsapp-icon.dim_64x64.png)",
   "existing_features": [
     {
       "id": "feature-create-a-hero-section-with-the-business-name-magic-ac-service-repair-a-bold-tagline-emphasizing-fast-reliable-ac-service-in-ahmedabad-gandhinagar-a-prominent-book-now-call-to-action-button-that-scrolls-to-the-contact-form-and-the-phone-number-80002-62644-displayed-as-a-clickable-tel-link",
@@ -196,6 +197,46 @@
         "REQ-23"
       ],
       "version": 1
+    },
+    {
+      "id": "feature-add-a-language-toggle-to-the-navbar-that-allows-users-to-switch-between-english-hindi-and-gujarati-the-selected-language-should-persist-in-localstorage-and-update-all-visible-website-text-across-all-components-hero-services-upholsteryservices-pricelist-acjetgallery-trustbadges-serviceareas-contactbooking-footer-navbar-to-the-selected-language-provide-full-translations-for-all-three-languages-for-all-user-facing-strings-default-language-is-english",
+      "title": "Add a language toggle to the Navbar that allows users to switch between English, Hindi (हिन्दी), and Gujarati (ગુજરાતી). The selected language should persist in localStorage and update all visible website text across all components (Hero, Services, UpholsteryServices, PriceList, ACJetGallery, TrustBadges, ServiceAreas, ContactBooking, Footer, Navbar) to the selected language. Provide full translations for all three languages for all user-facing strings. Default language is English.",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-faq-frequently-asked-questions-section-to-the-website-placed-between-the-trustbadges-section-and-the-serviceareas-section-or-before-contactbooking-the-section-should-include-at-least-12-questions-and-answers-covering-common-ac-service-and-cleaning-queries-include-questions-such-as-what-is-ac-foam-water-jet-service-how-often-should-i-service-my-split-ac-do-you-offer-same-day-ac-service-in-nikol-and-naroda-what-is-the-cost-of-ac-service-in-ahmedabad-how-long-does-ac-cleaning-take-do-you-service-all-split-ac-brands-what-areas-do-you-cover-in-ahmedabad-and-gandhinagar-how-do-i-book-an-ac-service-what-is-included-in-amc-annual-maintenance-contract-what-is-the-difference-between-ac-water-jet-and-foam-water-jet-service-do-you-offer-sofa-deep-cleaning-services-what-is-the-price-of-sofa-deep-cleaning-per-running-foot-each-faq-item-should-be-an-expandable-accordion-style-the-section-consistently-with-the-existing-deep-ocean-blue-electric-cyan-theme-the-faq-content-should-be-included-in-the-multi-language-translation-system-req-24-so-it-displays-in-the-user-s-selected-language",
+      "title": "Add a new FAQ (Frequently Asked Questions) section to the website, placed between the TrustBadges section and the ServiceAreas section (or before ContactBooking). The section should include at least 12 questions and answers covering common AC service and cleaning queries. Include questions such as: 'What is AC Foam Water Jet Service?', 'How often should I service my Split AC?', 'Do you offer same-day AC service in Nikol and Naroda?', 'What is the cost of AC service in Ahmedabad?', 'How long does AC cleaning take?', 'Do you service all Split AC brands?', 'What areas do you cover in Ahmedabad and Gandhinagar?', 'How do I book an AC service?', 'What is included in AMC (Annual Maintenance Contract)?', 'What is the difference between AC Water Jet and Foam Water Jet service?', 'Do you offer sofa deep cleaning services?', 'What is the price of sofa deep cleaning per running foot?'. Each FAQ item should be an expandable accordion. Style the section consistently with the existing Deep Ocean Blue / Electric Cyan theme. The FAQ content should be included in the multi-language translation system (REQ-24) so it displays in the user's selected language.",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-floating-call-button-displayed-alongside-the-existing-floating-whatsapp-button-in-the-bottom-right-corner-of-every-page-the-call-button-should-link-to-tel-918000262644-display-a-phone-icon-use-the-same-vibration-pulse-animation-already-applied-to-other-call-buttons-on-the-site-and-be-styled-consistently-with-the-existing-deep-ocean-blue-electric-cyan-theme-both-the-call-and-whatsapp-floating-buttons-should-be-visible-on-all-screen-sizes",
+      "title": "Add a floating Call button displayed alongside the existing floating WhatsApp button in the bottom-right corner of every page. The Call button should link to tel:+918000262644, display a phone icon, use the same vibration/pulse animation already applied to other call buttons on the site, and be styled consistently with the existing Deep Ocean Blue / Electric Cyan theme. Both the Call and WhatsApp floating buttons should be visible on all screen sizes.",
+      "reqIds": [
+        "REQ-27"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-whatsapp-icon-used-in-the-floating-whatsapp-button-and-throughout-the-site-navbar-hero-contactbooking-footer-with-the-official-whatsapp-brand-svg-icon-green-logo-with-white-phone-handset-inside-ensure-the-icon-is-recognizable-as-the-real-whatsapp-brand-icon-rather-than-a-generic-messaging-icon",
+      "title": "Replace the current WhatsApp icon used in the floating WhatsApp button and throughout the site (Navbar, Hero, ContactBooking, Footer) with the official WhatsApp brand SVG icon (green logo with white phone handset inside). Ensure the icon is recognizable as the real WhatsApp brand icon rather than a generic messaging icon.",
+      "reqIds": [
+        "REQ-28"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-5-star-reviews-testimonials-section-to-the-website-placed-between-the-trustbadges-section-and-the-faq-section-or-before-the-serviceareas-section-display-at-least-6-customer-review-cards-each-showing-a-5-star-rating-customer-name-area-at-least-2-reviews-from-nikol-and-2-from-naroda-and-a-short-testimonial-comment-about-the-ac-or-cleaning-service-style-the-section-consistently-with-the-existing-deep-ocean-blue-electric-cyan-theme-include-translations-for-all-three-languages-english-hindi-gujarati-using-the-existing-languagecontext-translations-system",
+      "title": "Add a new '5-Star Reviews' testimonials section to the website, placed between the TrustBadges section and the FAQ section (or before the ServiceAreas section). Display at least 6 customer review cards, each showing: a 5-star rating (★★★★★), customer name, area (at least 2 reviews from Nikol and 2 from Naroda), and a short testimonial comment about the AC or cleaning service. Style the section consistently with the existing Deep Ocean Blue / Electric Cyan theme. Include translations for all three languages (English, Hindi, Gujarati) using the existing LanguageContext/translations system.",
+      "reqIds": [
+        "REQ-29"
+      ],
+      "version": 1
     }
   ],
   "new_feature_requests": [
@@ -304,6 +345,50 @@
     {
       "id": "AR-18",
       "summary": "Add top-notch SEO keywords: 'best AC service near me', 'best AC repair near me', and related high-traffic local search terms",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Add multi-language support with Hindi, English, and Gujarati language toggle options",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Add top-notch SEO keywords for Nikol, Naroda, and surrounding areas: 'best AC service Nikol', 'best AC service Naroda', 'AC service near Nikol Naroda', and related Gujarati/local search terms",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Add FAQ/Question & Answer section to the website covering common AC and cleaning service queries",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-23",
+      "summary": "Enhance the SEO meta tags in frontend/index.html to add hyper-local, high-traffic keywords targeting Nikol, Naroda, and surrounding areas. Include: 'best AC service Nikol', 'best AC repair Nikol', 'AC service near Nikol', 'best AC service Naroda', 'best AC repair Naroda', 'AC service near Naroda', 'AC service Nikol Naroda', 'AC repair Nikol Naroda', 'split AC service Nikol', 'split AC service Naroda', 'AC water jet service Nikol', 'AC water jet service Naroda', 'AC foam jet cleaning Nikol', 'AC foam jet cleaning Naroda', 'sofa cleaning Nikol', 'sofa cleaning Naroda', 'best home cleaning service Nikol', 'best home cleaning service Naroda', 'AC technician Nikol', 'AC technician Naroda', 'same day AC service Nikol', 'same day AC service Naroda', 'nikol ac service', 'naroda ac service', 'nikol naroda ac repair', 'AC service Bapunagar', 'AC service Vastral', 'AC service Odhav', 'AC service Krishnanagar'. Also add Gujarati transliteration keywords such as 'nikol ma best ac service', 'naroda ma best ac service', 'nikol naroda ac tamara na ghar par'. Update the meta description to prominently mention Nikol and Naroda as key service areas.",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-24",
+      "summary": "Add a Call button displayed alongside the WhatsApp button (e.g., in floating buttons area or contact section)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-25",
+      "summary": "Replace WhatsApp icon with original/official WhatsApp brand icon",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-26",
+      "summary": "Add 5-star reviews/testimonials section with customer comments mentioning Nikol and Naroda areas",
       "reqIds": [],
       "status": "pending"
     }

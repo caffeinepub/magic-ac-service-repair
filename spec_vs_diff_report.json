@@ -1,18 +1,36 @@
 {
   "kind": "spec_vs_diff_report",
   "version": "1.0",
-  "generatedAt": "2026-02-24T17:38:16.051Z",
-  "summary": "All four requirements (REQ-20, REQ-21, REQ-22, REQ-23) appear to be implemented in the diff. The new UpholsteryServices component was added with all four service cards, the ContactBooking dropdown was updated with the new cleaning options, PriceList was updated with upholstery pricing cards, and index.html SEO meta tags were enhanced with all required keywords and updated description. No significant missing requirements or hallucinated features were detected.",
-  "missing_requirements": [],
+  "generatedAt": "2026-02-24T18:25:19.997Z",
+  "summary": "The diff implements REQ-27 (floating Call button), REQ-28 (official WhatsApp brand icon in floating button), and REQ-29 (Reviews section with translations). REQ-27 is mostly complete but the Call button only has animate-shake without an explicit glow/pulse animation. REQ-28 is partially complete — the floating WhatsApp button is updated but there is no evidence Navbar, Hero, ContactBooking, and Footer WhatsApp icons were updated. REQ-29 appears fully implemented with a Reviews component, translations, and placement between TrustBadges and FAQ.",
+  "missing_requirements": [
+    {
+      "id": "REQ-27",
+      "requirement": "The Call button should have the same vibration and glow/pulse animation as other call buttons on the site.",
+      "reason": "CallButton.tsx uses animate-shake but does not include animate-glow-pulse or an equivalent pulsing glow animation. The acceptance criteria explicitly require both vibration and glow/pulse animation on the Call button.",
+      "evidence": [
+        "frontend/src/components/CallButton.tsx"
+      ]
+    },
+    {
+      "id": "REQ-28",
+      "requirement": "All other WhatsApp links/buttons across the site (Navbar, Hero, ContactBooking, Footer) also use the official WhatsApp brand icon.",
+      "reason": "Only WhatsAppButton.tsx is listed as modified in the diff. Navbar, Hero, ContactBooking, and Footer are not among the modified files, so there is no evidence their WhatsApp icons were replaced with the official brand image.",
+      "evidence": [
+        "frontend/src/components/WhatsAppButton.tsx",
+        "frontend-file-summaries.txt"
+      ]
+    }
+  ],
   "hallucinated_features": [],
-  "confidence": 0.92,
+  "confidence": 0.8,
   "changed_files": [
     "frontend-file-summaries.txt",
-    "frontend/index.html",
     "frontend/src/App.tsx",
-    "frontend/src/components/ContactBooking.tsx",
-    "frontend/src/components/PriceList.tsx",
-    "frontend/src/components/UpholsteryServices.tsx",
+    "frontend/src/components/CallButton.tsx",
+    "frontend/src/components/Reviews.tsx",
+    "frontend/src/components/WhatsAppButton.tsx",
+    "frontend/src/i18n/translations.ts",
     "project_state.json"
   ]
 }

@@ -1,6 +1,11 @@
 import { Phone, MessageCircle, ChevronDown, Star, CheckCircle } from 'lucide-react';
+import { useLanguage } from '../contexts/LanguageContext';
+import { translations } from '../i18n/translations';
 
 export default function Hero() {
+  const { language } = useLanguage();
+  const t = translations[language].hero;
+
   const scrollTo = (id: string) => {
     const el = document.getElementById(id);
     if (el) el.scrollIntoView({ behavior: 'smooth' });
@@ -17,13 +22,11 @@ export default function Hero() {
           style={{ background: 'radial-gradient(circle, oklch(0.78 0.16 195), transparent)' }} />
         <div className="absolute bottom-20 left-10 w-96 h-96 rounded-full opacity-5"
           style={{ background: 'radial-gradient(circle, oklch(0.78 0.16 195), transparent)' }} />
-        {/* Grid pattern */}
         <div className="absolute inset-0 opacity-[0.03]"
           style={{
             backgroundImage: 'linear-gradient(oklch(0.78 0.16 195) 1px, transparent 1px), linear-gradient(90deg, oklch(0.78 0.16 195) 1px, transparent 1px)',
             backgroundSize: '60px 60px'
           }} />
-        {/* Snowflake dots */}
         {[...Array(12)].map((_, i) => (
           <div
             key={i}
@@ -46,27 +49,24 @@ export default function Hero() {
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-electric-cyan/10 border border-electric-cyan/30 mb-6">
               <Star className="w-4 h-4 text-electric-cyan fill-current" />
               <span className="text-electric-cyan text-sm font-semibold">
-                #1 Split AC Service in Ahmedabad & Gandhinagar
+                {t.badge}
               </span>
             </div>
 
             {/* Heading */}
             <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight mb-4">
-              Magic AC{' '}
-              <span className="text-gradient-cyan">Service</span>
-              <br />& Repair
+              {t.heading1}{' '}
+              <span className="text-gradient-cyan">{t.heading2}</span>
+              <br />{t.heading3}
             </h1>
 
             <p className="text-white/70 text-lg sm:text-xl leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
-              Fast, reliable & affordable <span className="text-electric-cyan font-semibold">Split AC</span> services across{' '}
-              <span className="text-electric-cyan font-semibold">Ahmedabad</span> &{' '}
-              <span className="text-electric-cyan font-semibold">Gandhinagar</span>.
-              Same-day service available!
+              {t.subheading}
             </p>
 
             {/* Trust indicators */}
             <div className="flex flex-wrap gap-3 justify-center lg:justify-start mb-8">
-              {['Same Day Service', 'Certified Technicians', 'Split AC Specialist'].map((item) => (
+              {t.trustItems.map((item) => (
                 <div key={item} className="flex items-center gap-1.5 text-white/80 text-sm">
                   <CheckCircle className="w-4 h-4 text-electric-cyan flex-shrink-0" />
                   <span>{item}</span>
@@ -80,7 +80,7 @@ export default function Hero() {
                 onClick={() => scrollTo('contact')}
                 className="btn-cyan px-8 py-4 rounded-2xl text-lg font-bold shadow-cyan-lg flex items-center justify-center gap-2"
               >
-                Book Now
+                {t.bookNow}
                 <ChevronDown className="w-5 h-5" />
               </button>
               <a
@@ -88,7 +88,7 @@ export default function Hero() {
                 className="animate-shake flex items-center justify-center gap-3 px-8 py-4 rounded-2xl border-2 border-white/20 text-white font-bold text-lg hover:border-electric-cyan hover:text-electric-cyan transition-all duration-200 bg-white/5 hover:bg-white/10"
               >
                 <Phone className="w-5 h-5" />
-                80002 62644
+                {t.callBtn}
               </a>
             </div>
 
@@ -101,7 +101,7 @@ export default function Hero() {
                 className="animate-glow-pulse inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-green-500/20 border border-green-400/30 text-white/80 hover:text-white transition-colors text-sm"
               >
                 <MessageCircle className="w-4 h-4 text-green-400" />
-                <span>Chat on WhatsApp</span>
+                <span>{t.whatsapp}</span>
               </a>
             </div>
           </div>
@@ -109,7 +109,6 @@ export default function Hero() {
           {/* Right Content - Image */}
           <div className="relative flex justify-center lg:justify-end">
             <div className="relative">
-              {/* Glow effect */}
               <div className="absolute inset-0 rounded-3xl blur-3xl opacity-20"
                 style={{ background: 'oklch(0.78 0.16 195)' }} />
               <img
@@ -121,11 +120,11 @@ export default function Hero() {
               {/* Floating stat cards */}
               <div className="absolute -bottom-4 -left-4 bg-white rounded-2xl p-4 shadow-card-hover">
                 <div className="text-deep-blue-800 font-heading font-black text-2xl">5000+</div>
-                <div className="text-deep-blue-500 text-xs font-medium">Happy Customers</div>
+                <div className="text-deep-blue-500 text-xs font-medium">{t.happyCustomers}</div>
               </div>
               <div className="absolute -top-4 -right-4 bg-electric-cyan rounded-2xl p-4 shadow-cyan">
                 <div className="text-deep-blue-900 font-heading font-black text-2xl">10+</div>
-                <div className="text-deep-blue-800 text-xs font-medium">Years Experience</div>
+                <div className="text-deep-blue-800 text-xs font-medium">{t.yearsExp}</div>
               </div>
             </div>
           </div>

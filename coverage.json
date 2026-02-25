@@ -1,59 +1,56 @@
 {
   "kind": "coverage_report",
   "version": "1.0",
-  "generatedAt": "2026-02-24T17:38:16.054Z",
+  "generatedAt": "2026-02-24T18:25:20.001Z",
   "sources": {
     "buildRequest": true,
     "implementationPlan": true
   },
   "requirements": {
-    "total": 4,
-    "implemented": 4,
+    "total": 3,
+    "implemented": 3,
     "items": [
       {
-        "id": "REQ-20",
-        "summary": "Add a new 'Sofa & Upholstery Deep Cleaning' service section to the website. The section should showcase four cleaning services: Sofa Deep Cleaning (₹90 per running foot), Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning. Display each service as a card with an appropriate icon, service title, short description, and pricing where applicable. Place this section after the existing Services section (before PriceList or ACJetGallery). Style it consistently with the existing Deep Ocean Blue / Electric Cyan theme.",
+        "id": "REQ-27",
+        "summary": "Add a floating Call button displayed alongside the existing floating WhatsApp button in the bottom-right corner of every page. The Call button should link to tel:+918000262644, display a phone icon, use the same vibration/pulse animation already applied to other call buttons on the site, and be styled consistently with the existing Deep Ocean Blue / Electric Cyan theme. Both the Call and WhatsApp floating buttons should be visible on all screen sizes.",
         "status": "implemented",
         "plannedFiles": [
-          "frontend/src/components/UpholsteryServices.tsx",
+          "frontend/src/components/CallButton.tsx",
           "frontend/src/App.tsx"
         ],
         "matchedFiles": [
-          "frontend/src/components/UpholsteryServices.tsx",
+          "frontend/src/components/CallButton.tsx",
           "frontend/src/App.tsx"
         ]
       },
       {
-        "id": "REQ-21",
-        "summary": "Add 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning' as selectable options in the Contact & Booking section's service type dropdown alongside the existing AC service options.",
+        "id": "REQ-28",
+        "summary": "Replace the current WhatsApp icon used in the floating WhatsApp button and throughout the site (Navbar, Hero, ContactBooking, Footer) with the official WhatsApp brand SVG icon (green logo with white phone handset inside). Ensure the icon is recognizable as the real WhatsApp brand icon rather than a generic messaging icon.",
         "status": "implemented",
         "plannedFiles": [
-          "frontend/src/components/ContactBooking.tsx"
+          "frontend/src/components/WhatsAppButton.tsx",
+          "frontend/src/components/Navbar.tsx",
+          "frontend/src/components/Hero.tsx",
+          "frontend/src/components/ContactBooking.tsx",
+          "frontend/src/components/Footer.tsx"
         ],
         "matchedFiles": [
-          "frontend/src/components/ContactBooking.tsx"
+          "frontend/src/components/WhatsAppButton.tsx"
         ]
       },
       {
-        "id": "REQ-22",
-        "summary": "Add Sofa Deep Cleaning pricing entry (₹90 per running foot) to the existing PriceList section, alongside the AC service prices. Also add entries for Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning with appropriate pricing labels (e.g., 'Price on Request' or a standard rate if known). Style the new entries consistently with the existing price cards.",
+        "id": "REQ-29",
+        "summary": "Add a new '5-Star Reviews' testimonials section to the website, placed between the TrustBadges section and the FAQ section (or before the ServiceAreas section). Display at least 6 customer review cards, each showing: a 5-star rating (★★★★★), customer name, area (at least 2 reviews from Nikol and 2 from Naroda), and a short testimonial comment about the AC or cleaning service. Style the section consistently with the existing Deep Ocean Blue / Electric Cyan theme. Include translations for all three languages (English, Hindi, Gujarati) using the existing LanguageContext/translations system.",
         "status": "implemented",
         "plannedFiles": [
-          "frontend/src/components/PriceList.tsx"
+          "frontend/src/components/Reviews.tsx",
+          "frontend/src/i18n/translations.ts",
+          "frontend/src/App.tsx"
         ],
         "matchedFiles": [
-          "frontend/src/components/PriceList.tsx"
-        ]
-      },
-      {
-        "id": "REQ-23",
-        "summary": "Enhance the SEO meta tags in frontend/index.html to add top-notch, high-traffic keywords including: 'best AC service near me', 'best AC repair near me', 'AC service near me Ahmedabad', 'AC repair near me Ahmedabad', 'AC service near me Gandhinagar', 'split AC service near me', 'sofa cleaning near me Ahmedabad', 'sofa deep cleaning Ahmedabad', 'sofa cleaning Gandhinagar', 'carpet cleaning Ahmedabad', 'mattress cleaning Ahmedabad', 'chair cleaning Ahmedabad', 'sofa cleaning per running foot Ahmedabad', 'best sofa cleaning service Ahmedabad', 'upholstery cleaning Ahmedabad', 'home cleaning service Ahmedabad'. Update the meta description to also mention sofa, carpet, chair, and mattress deep cleaning services alongside the AC services. Update the page title or add alternate title tags if beneficial for SEO.",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/index.html"
-        ],
-        "matchedFiles": [
-          "frontend/index.html"
+          "frontend/src/components/Reviews.tsx",
+          "frontend/src/i18n/translations.ts",
+          "frontend/src/App.tsx"
         ]
       }
     ]
@@ -63,15 +60,12 @@
     "feature_evidence.json",
     "frontend-file-summaries.txt",
     "frontend-implementation-plan.json",
-    "frontend/index.html",
-    "frontend/public/assets/generated/carpet-icon.dim_200x200.png",
-    "frontend/public/assets/generated/mattress-icon.dim_200x200.png",
-    "frontend/public/assets/generated/sofa-cleaning-hero.dim_800x500.jpg",
-    "frontend/public/assets/generated/sofa-icon.dim_200x200.png",
+    "frontend/public/assets/generated/whatsapp-icon.dim_64x64.png",
     "frontend/src/App.tsx",
-    "frontend/src/components/ContactBooking.tsx",
-    "frontend/src/components/PriceList.tsx",
-    "frontend/src/components/UpholsteryServices.tsx",
+    "frontend/src/components/CallButton.tsx",
+    "frontend/src/components/Reviews.tsx",
+    "frontend/src/components/WhatsAppButton.tsx",
+    "frontend/src/i18n/translations.ts",
     "project_state.json",
     "scratch/component-selection.json",
     "spec.md",

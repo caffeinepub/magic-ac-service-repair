@@ -1,6 +1,9 @@
 import { useState, useEffect } from 'react';
 import { Phone, Menu, X, Wind } from 'lucide-react';
 import { SiInstagram } from 'react-icons/si';
+import { useLanguage } from '../contexts/LanguageContext';
+import { translations } from '../i18n/translations';
+import type { Language } from '../contexts/LanguageContext';
 
 // Google "G" SVG icon inline
 function GoogleIcon({ className }: { className?: string }) {
@@ -19,9 +22,17 @@ function GoogleIcon({ className }: { className?: string }) {
   );
 }
 
+const langOptions: { code: Language; label: string }[] = [
+  { code: 'en', label: 'EN' },
+  { code: 'hi', label: 'हि' },
+  { code: 'gu', label: 'ગુ' },
+];
+
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const { language, setLanguage } = useLanguage();
+  const t = translations[language].navbar;
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -36,10 +47,10 @@ export default function Navbar() {
   };
 
   const navLinks = [
-    { label: 'Home', id: 'home' },
-    { label: 'Services', id: 'services' },
-    { label: 'Service Areas', id: 'service-areas' },
-    { label: 'Contact', id: 'contact' },
+    { label: t.home, id: 'home' },
+    { label: t.services, id: 'services' },
+    { label: t.serviceAreas, id: 'service-areas' },
+    { label: t.contact, id: 'contact' },
   ];
 
   return (
@@ -85,6 +96,24 @@ export default function Navbar() {
 
           {/* Desktop CTA */}
           <div className="hidden lg:flex items-center gap-3">
+            {/* Language Switcher */}
+            <div className="flex items-center gap-0.5 bg-white/10 rounded-lg p-0.5">
+              {langOptions.map((opt) => (
+                <button
+                  key={opt.code}
+                  onClick={() => setLanguage(opt.code)}
+                  className={`px-2.5 py-1 rounded-md text-xs font-bold transition-all duration-200 ${
+                    language === opt.code
+                      ? 'bg-electric-cyan text-deep-blue-900'
+                      : 'text-white/70 hover:text-white'
+                  }`}
+                  aria-label={`Switch to ${opt.label}`}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
+
             <a
               href="https://www.instagram.com/magical_sofa_cleaning?igsh=MW42bHIweG9oZDV0bQ=="
               target="_blank"
@@ -115,12 +144,29 @@ export default function Navbar() {
               onClick={() => scrollTo('contact')}
               className="btn-cyan px-5 py-2.5 rounded-xl text-sm font-bold shadow-cyan hover:shadow-cyan-lg"
             >
-              Book Now
+              {t.bookNow}
             </button>
           </div>
 
           {/* Mobile Menu Button */}
-          <div className="flex lg:hidden items-center gap-3">
+          <div className="flex lg:hidden items-center gap-2">
+            {/* Mobile Language Switcher */}
+            <div className="flex items-center gap-0.5 bg-white/10 rounded-lg p-0.5">
+              {langOptions.map((opt) => (
+                <button
+                  key={opt.code}
+                  onClick={() => setLanguage(opt.code)}
+                  className={`px-2 py-0.5 rounded-md text-xs font-bold transition-all duration-200 ${
+                    language === opt.code
+                      ? 'bg-electric-cyan text-deep-blue-900'
+                      : 'text-white/70 hover:text-white'
+                  }`}
+                  aria-label={`Switch to ${opt.label}`}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
             <a
               href="https://www.instagram.com/magical_sofa_cleaning?igsh=MW42bHIweG9oZDV0bQ=="
               target="_blank"
@@ -175,7 +221,7 @@ export default function Navbar() {
                 className="animate-shake btn-cyan py-3 rounded-xl font-bold text-center flex items-center justify-center gap-2 text-sm"
               >
                 <Phone className="w-4 h-4" />
-                Call: 80002 62644
+                {t.callUs}
               </a>
               <a
                 href="https://wa.me/918000262644"
@@ -183,7 +229,7 @@ export default function Navbar() {
                 rel="noopener noreferrer"
                 className="animate-glow-pulse py-3 rounded-xl font-bold text-center flex items-center justify-center gap-2 text-sm bg-green-500 hover:bg-green-400 text-white transition-colors"
               >
-                WhatsApp Us
+                {t.whatsappUs}
               </a>
             </div>
           </div>

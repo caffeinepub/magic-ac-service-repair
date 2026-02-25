@@ -1,76 +1,93 @@
 {
   "kind": "implementation_plan",
   "version": "1.0",
-  "title": "Add Sofa/Carpet/Chair/Mattress Cleaning Service & Enhanced SEO Keywords",
+  "title": "Add floating Call button, replace WhatsApp icon with official brand icon, add 5-star reviews section",
   "requirements": [
     {
-      "id": "REQ-20",
-      "summary": "Add a new 'Sofa & Upholstery Deep Cleaning' service section showcasing four cleaning services with cards, icons, descriptions, and pricing",
+      "id": "REQ-27",
+      "summary": "Add a floating Call button alongside the existing floating WhatsApp button with phone icon, tel: link to +918000262644, and vibration/pulse animation",
       "acceptanceCriteria": [
-        "A new section titled 'Sofa & Upholstery Deep Cleaning' is visible on the page",
-        "Cards for Sofa Deep Cleaning, Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning are displayed",
-        "Sofa Deep Cleaning card shows pricing of ₹90 per running foot",
-        "Each card has an icon, service title, and short description",
-        "Section is placed after the AC Services section",
-        "Section styling matches the existing Deep Ocean Blue / Electric Cyan theme"
+        "A floating Call button appears next to the floating WhatsApp button in the bottom-right corner on all pages",
+        "Clicking the Call button initiates a phone call to +918000262644 via tel: link",
+        "The Call button displays a phone/call icon",
+        "The Call button has the same vibration and glow/pulse animation as other call buttons on the site",
+        "Both floating buttons (Call and WhatsApp) are visible and usable on mobile and desktop"
       ],
       "file_operations": [
         {
-          "path": "frontend/src/components/UpholsteryServices.tsx",
+          "path": "frontend/src/components/CallButton.tsx",
           "operation": "create",
-          "description": "Create a new UpholsteryServices component that displays four service cards (Sofa Deep Cleaning at ₹90/running foot, Carpet Deep Cleaning, Chair Deep Cleaning, Mattress Deep Cleaning). Each card includes an icon, service title, short description, and pricing. Use the generated image assets: frontend/public/assets/generated/sofa-icon.dim_200x200.png, frontend/public/assets/generated/carpet-icon.dim_200x200.png, frontend/public/assets/generated/mattress-icon.dim_200x200.png for the service card icons. Style consistently with the existing Deep Ocean Blue (#0A2540), Ice White (#F0F8FF), Electric Cyan (#00D4FF) theme. Include a section heading 'Sofa & Upholstery Deep Cleaning' and a CTA button that smooth-scrolls to the contact section similar to the existing Services component."
+          "description": "Create a new floating Call button component that renders a fixed-position button linking to tel:+918000262644. Display a phone icon using lucide-react Phone icon. Apply the same vibration and pulse animation classes already used on other call buttons throughout the site. Position the button in the bottom-right corner above or beside the WhatsApp button using fixed positioning with appropriate z-index. Style consistently with Deep Ocean Blue / Electric Cyan theme and ensure visibility on all screen sizes."
         },
         {
           "path": "frontend/src/App.tsx",
           "operation": "modify",
-          "description": "Import the new UpholsteryServices component and add it to the page composition after the Services section and before PriceList, ensuring the new section is visible in the correct order within the application flow."
+          "description": "Import and render the new CallButton component alongside the existing WhatsAppButton at the root level so it appears on all pages. Position both floating buttons in the bottom-right corner ensuring they do not overlap and are both accessible on mobile and desktop viewports."
         }
       ]
     },
     {
-      "id": "REQ-21",
-      "summary": "Add Sofa, Carpet, Chair, and Mattress Deep Cleaning options to the Contact & Booking section's service type dropdown",
+      "id": "REQ-28",
+      "summary": "Replace all WhatsApp icons site-wide with the official WhatsApp brand SVG icon (green logo with white phone handset)",
       "acceptanceCriteria": [
-        "The booking form service type dropdown includes 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning' as options",
-        "All existing AC service options remain intact in the dropdown"
+        "The floating WhatsApp button uses the official WhatsApp brand SVG icon (green background with white phone/chat icon)",
+        "All other WhatsApp links/buttons across the site (Navbar, Hero, ContactBooking, Footer) also use the official WhatsApp brand icon",
+        "The icon is clearly recognizable as the official WhatsApp logo"
       ],
       "file_operations": [
+        {
+          "path": "frontend/src/components/WhatsAppButton.tsx",
+          "operation": "modify",
+          "description": "Replace the current icon implementation with an img element referencing the generated WhatsApp brand icon at frontend/public/assets/generated/whatsapp-icon.dim_64x64.png. Ensure the icon is properly sized, centered, and retains the green branding of the official WhatsApp logo within the button styling."
+        },
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "modify",
+          "description": "Replace any WhatsApp icon in the Navbar (social icons section) with an img element referencing frontend/public/assets/generated/whatsapp-icon.dim_64x64.png. Maintain existing link behavior and styling while making the official brand icon clearly visible."
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Replace any WhatsApp icon in the Hero CTA buttons with an img element referencing frontend/public/assets/generated/whatsapp-icon.dim_64x64.png. Preserve button styling and animations while displaying the official brand icon."
+        },
         {
           "path": "frontend/src/components/ContactBooking.tsx",
           "operation": "modify",
-          "description": "Add four new options to the serviceType select dropdown: 'Sofa Deep Cleaning', 'Carpet Deep Cleaning', 'Chair Deep Cleaning', and 'Mattress Deep Cleaning'. Preserve all seven existing AC service options (Split AC Installation, Service & Wash, Gas Refilling, Repair, Uninstallation, AMC, Emergency Repair). Maintain the existing validation logic and WhatsApp integration."
+          "description": "Replace any WhatsApp icon in the contact cards or buttons with an img element referencing frontend/public/assets/generated/whatsapp-icon.dim_64x64.png. Ensure the official brand icon is recognizable in all contact interaction points."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Replace any WhatsApp icon in the Footer contact links or social icons with an img element referencing frontend/public/assets/generated/whatsapp-icon.dim_64x64.png. Maintain footer layout and styling while showing the official brand logo."
         }
       ]
     },
     {
-      "id": "REQ-22",
-      "summary": "Add Sofa Deep Cleaning and other upholstery cleaning service pricing entries to the PriceList section",
+      "id": "REQ-29",
+      "summary": "Add a new 5-Star Reviews testimonials section with at least 6 customer review cards displaying name, area (including Nikol and Naroda), stars, and comments in all three languages",
       "acceptanceCriteria": [
-        "PriceList section includes a card for 'Sofa Deep Cleaning – ₹90/running foot'",
-        "PriceList section includes cards for Carpet Deep Cleaning, Chair Deep Cleaning, and Mattress Deep Cleaning",
-        "New price cards match the visual style of existing AC service price cards"
+        "A testimonials/reviews section is visible on the page between TrustBadges and FAQ (or ServiceAreas)",
+        "At least 6 review cards are displayed, each showing 5 stars, customer name, area, and a comment",
+        "At least 2 reviews mention Nikol as the customer area and at least 2 mention Naroda",
+        "All review text is included in the multi-language translation system and displays correctly in English, Hindi, and Gujarati",
+        "The section is styled consistently with the Deep Ocean Blue / Electric Cyan theme",
+        "Section heading and subtext are translated for all three languages"
       ],
       "file_operations": [
         {
-          "path": "frontend/src/components/PriceList.tsx",
-          "operation": "modify",
-          "description": "Add four new pricing cards to the existing grid: 'Sofa Deep Cleaning' at ₹90 per running foot, 'Carpet Deep Cleaning' with appropriate pricing (e.g., 'Price on Request'), 'Chair Deep Cleaning' with appropriate pricing, and 'Mattress Deep Cleaning' with appropriate pricing. Style the new cards identically to the existing six Split AC service price cards, maintaining the transparent pricing theme and visual consistency. Use the same card layout, hover effects, and color scheme."
-        }
-      ]
-    },
-    {
-      "id": "REQ-23",
-      "summary": "Enhance SEO meta tags with top-notch high-traffic keywords for AC and upholstery cleaning services in Ahmedabad and Gandhinagar",
-      "acceptanceCriteria": [
-        "frontend/index.html meta keywords include 'best AC service near me', 'best AC repair near me', and all listed sofa/upholstery cleaning keywords",
-        "Meta description is updated to mention sofa, carpet, chair, and mattress deep cleaning in addition to AC services",
-        "All existing SEO keywords and structured data are preserved"
-      ],
-      "file_operations": [
+          "path": "frontend/src/components/Reviews.tsx",
+          "operation": "create",
+          "description": "Create a new Reviews component that renders a testimonials section with a translated heading and subtext using the LanguageContext. Display at least 6 review cards in a responsive grid, each card showing: a 5-star rating (rendered as ★★★★★ or using Star icons), customer name, area, and testimonial text. Ensure at least 2 reviews reference 'Nikol' and at least 2 reference 'Naroda' as the customer area. All review content (names, areas, comments) must come from translation keys. Style cards consistently with Deep Ocean Blue / Electric Cyan theme using existing design patterns (card backgrounds, borders, shadows). Use icons from lucide-react for stars or decorative elements."
+        },
         {
-          "path": "frontend/index.html",
+          "path": "frontend/src/i18n/translations.ts",
           "operation": "modify",
-          "description": "Update the meta keywords tag to include all requested keywords: 'best AC service near me', 'best AC repair near me', 'AC service near me Ahmedabad', 'AC repair near me Ahmedabad', 'AC service near me Gandhinagar', 'split AC service near me', 'sofa cleaning near me Ahmedabad', 'sofa deep cleaning Ahmedabad', 'sofa cleaning Gandhinagar', 'carpet cleaning Ahmedabad', 'mattress cleaning Ahmedabad', 'chair cleaning Ahmedabad', 'sofa cleaning per running foot Ahmedabad', 'best sofa cleaning service Ahmedabad', 'upholstery cleaning Ahmedabad', 'home cleaning service Ahmedabad'. Update the meta description to mention sofa, carpet, chair, and mattress deep cleaning services alongside the existing AC services. Update the Open Graph and Twitter Card descriptions similarly. Preserve all existing AC-related keywords, Schema.org structured data, and other meta tags."
+          "description": "Add a new 'reviews' section to the translations object for English, Hindi, and Gujarati. Include keys for: section heading, subtext, and an array of at least 6 review objects each containing name, area, and comment fields. Ensure at least 2 reviews have area set to 'Nikol' and at least 2 have area set to 'Naroda'. Provide authentic-sounding customer testimonials about AC service or upholstery cleaning for each language. Translate all text naturally for Hindi (Devanagari script) and Gujarati (Gujarati script)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the new Reviews component in the main page flow. Place it between the TrustBadges section and the FAQ section (or before ServiceAreas if FAQ is not adjacent). Ensure the section is visible and properly spaced within the overall page layout."
         }
       ]
     }
